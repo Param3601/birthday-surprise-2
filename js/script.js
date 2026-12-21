@@ -65,17 +65,21 @@ window.onYouTubeIframeAPIReady = function () {
 
     if (openButton && welcome && page2) {
 
-        openButton.addEventListener("click", function () {
+       openButton.addEventListener("click", function () {
 
-            welcome.style.display = "none";
-            page2.style.display = "flex";
+    welcome.style.display = "none";
+    page2.style.display = "flex";
 
-            window.scrollTo({
-                top: 0,
-                behavior: "smooth"
-            });
+    if (birthdayMusicReady && birthdayMusicPlayer) {
+        birthdayMusicPlayer.playVideo();
+    }
 
-        });
+    window.scrollTo({
+        top: 0,
+        behavior: "smooth"
+    });
+
+});
     }
 
 
