@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#f8e8f0">
+
+    <title>A Little Surprise For You</title>
+
+    <!-- GOOGLE FONTS -->
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:wght@500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- CSS -->
+
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+
+<body>
+
+
+    <!-- ================================= -->
+    <!-- PAGE 1: WELCOME SCREEN            -->
+    <!-- ================================= -->
+
+    <main class="welcome" id="welcome">
+
+        <div class="glow glow-one"></div>
+        <div class="glow glow-two"></div>
+
+        <div class="floating-hearts" aria-hidden="true" id="floatingHearts"></div>
+
+        <div class="welcome-content">
+
+            <p class="eyebrow">A LITTLE SOMETHING, MADE WITH LOVE</p>
+
+            <h1>
+                <span class="her-name">Happy Birthday Kanishka</span>
+                <span class="period">.</span>
+            </h1>
+
+            <p class="intro">
+                A little collection of smiles, memories, and things<br class="desktop-break">
+                I wanted to tell you. This is just for you.
+            </p>
+
+
+            <!-- HER PHOTOGRAPH + SONG PLAYER -->
+
+<div class="portrait-song-combo">
+
+    <!-- YOUTUBE PLAYER BEHIND PHOTO -->
+    <div class="portrait-song-player">
+        <iframe
+        id="firstSongPlayer"
+            src="https://www.youtube.com/embed/aUivX_zLlKo?autoplay=1&playsinline=1&loop=1&playlist=aUivX_zLlKo&enablejsapi=1"
+            title="Birthday Song"
+            loading="lazy"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            referrerpolicy="strict-origin-when-cross-origin"
+            allowfullscreen>
+        </iframe>
+    </div>
+
+    <!-- ORIGINAL PHOTO IN FRONT -->
+    <div class="portrait-frame">
+
+        <img
+            src="photos/photo4.jpeg"
+            alt="A favourite photo"
+            class="portrait"
+            onerror="this.style.display='none'; this.nextElementSibling.style.display='grid';"
+        >
+
+        <div class="photo-placeholder">
+            <span>♡</span>
+            <small>Your favourite photo goes here</small>
+        </div>
+
+        <span class="photo-sparkle sparkle-one">✦</span>
+        <span class="photo-sparkle sparkle-two">✧</span>
+
+    </div>
+
+</div>
+
+
+            <p class="birthday-line">
+                You make ordinary days feel a little more special.
+            </p>
+
+
+            <button class="open-button" id="openButton">
+                Next Page
+            </button>
+
+
+            <p class="scroll-hint">
+                MADE JUST FOR YOU · WITH LOVE
+            </p>
+
+        </div>
+
+    </main>
+
+
+
+    <!-- ================================= -->
+    <!-- PAGE 2: BIRTHDAY NOTE             -->
+    <!-- ================================= -->
+
+    <section class="birthday-note" id="page2">
+
+        <div class="note-card">
+
+            <p class="note-label">A LITTLE NOTE FOR YOU ♡</p>
+
+            <h1>Happy Birthday, Kishu!</h1>
+
+            <p class="note-message">
+
+                I hope this new chapter of your life brings you
+                endless happiness, beautiful opportunities and
+                all the success you've been working towards.
+
+                <br><br>
+
+                May you keep growing, achieving your dreams
+                and becoming the person you've always wanted to be.
+
+                <br><br>
+
+                And thank you for staying by my side,
+                for being there through everything
+                and for being a part of my life.
+
+                <br><br>
+
+                I genuinely wish nothing but the best for you.
+                You deserve all the happiness in the world. ❤️
+
+            </p>
+
+
+            <button id="thankYouButton" class="thankyou-btn">
+                Thank You ♡
+            </button>
+
+
+            <!-- PRANK MESSAGE -->
+
+            <div id="prankMessage" class="prank-message">
+
+                <h2>Bas itna hi socha tha? 😏</h2>
+
+                <div id="prankButtons" class="prank-buttons">
+
+                    <button id="yesButton">
+                        Yes, Aur isse jyda kya hi umeed kar sakte hai tumse
+                    </button>
+
+                    <button id="normalButton">
+                        I Know You won't do anything Normal ❤️
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- ================================= -->
+    <!-- PAGE 3: THREE.JS DARK ROOM        -->
+    <!-- ================================= -->
+
+    <section class="dark-room" id="page3">
+
+    <div id="threeSceneContainer" class="three-scene-container"></div>
+
+   <!-- SECOND YOUTUBE PLAYER -->
+<div id="secondSongContainer">
+    <iframe
+        id="secondSongPlayer"
+        src="https://www.youtube.com/embed/0ZfIIDS41y0?enablejsapi=1&autoplay=0&playsinline=1"
+        title="Second Birthday Song"
+        allow="autoplay; encrypted-media; picture-in-picture"
+        referrerpolicy="strict-origin-when-cross-origin"
+        allowfullscreen>
+    </iframe>
+</div>
+
+</section>
+
+
+
+    <!-- ================================= -->
+    <!-- JAVASCRIPT                       -->
+    <!-- ================================= -->
+
+    <script src="js/script.js"></script>
+
+    <script type="module" src="js/three-scene.js"></script>
+
+
+    <!-- ========================================
+     FINAL BIRTHDAY REVEAL PAGE
+======================================== -->
+
+<section id="finalBirthdayPage">
+
+    <!-- Background Photo -->
+    <div class="birthday-background"></div>
+
+    <!-- Dark overlay -->
+    <div class="birthday-overlay"></div>
+
+    <!-- Fireworks -->
+    <canvas id="fireworksCanvas"></canvas>
+
+    <!-- Left Floating Balloons -->
+    <div class="balloons left-balloons">
+        <span>🎈</span>
+        <span>🎈</span>
+        <span>🎈</span>
+        <span>🎈</span>
+    </div>
+
+    <!-- Right Floating Balloons -->
+    <div class="balloons right-balloons">
+        <span>🎈</span>
+        <span>🎈</span>
+        <span>🎈</span>
+        <span>🎈</span>
+    </div>
+
+    <!-- Birthday Text -->
+    <div class="final-birthday-content">
+
+        <p class="final-eyebrow">TODAY IS ALL ABOUT YOU ♡</p>
+
+        <h1>
+            HAPPY BIRTHDAY<br>
+            KISHU!! ❤️
+        </h1>
+
+        <div class="birthday-divider">✦ ♡ ✦</div>
+
+        <p class="final-birthday-note">
+             I don't know what all the coming years have planned for us, 🌷<br>
+    but I know I'd love to be there for as many of them as I can. ❤️<br>
+    For the random talks, silly fights, endless teasing, 🥹<br>
+    the little moments and all the things we'll laugh about later. 🫶🏻<br><br>
+
+    I think my favourite thing about us is all the little things,<br>
+    your expressions, your smile and moments that probably seem ordinary to everyone else. 💗<br>
+    But somehow, I end up remembering them. ✨<br><br>
+
+    I hope you always feel loved, appreciated and understood. 🫂<br>
+    I hope you never feel like you have to hide the little things that make you you. 🌸<br>
+    And I hope we keep choosing each other, even on the ordinary days. ♾️<br>
+    I hope I get to see you grow, achieve everything you dream of,<br>
+    and annoy you for a very, very long time. 🤭❤️<br><br>
+
+    Happy birthday, my favourite person. 🎂💕
+    Keep smiling, Kishu. ❤️
+        </p>
+
+        <p class="final-signature">With all my love ♡</p>
+
+    </div>
+
+</section>
+
+<script src="https://www.youtube.com/iframe_api"></script>
+</body>
+
+</html>
