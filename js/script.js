@@ -75,9 +75,11 @@ window.onYouTubeIframeAPIReady = function () {
     welcome.style.display = "none";
     page2.style.display = "flex";
 
-    if (birthdayMusicReady && birthdayMusicPlayer) {
-        birthdayMusicPlayer.playVideo();
-    }
+    musicStartRequested = true;
+
+if (birthdayMusicReady && birthdayMusicPlayer) {
+    birthdayMusicPlayer.playVideo();
+}
 
     window.scrollTo({
         top: 0,
