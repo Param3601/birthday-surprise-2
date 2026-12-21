@@ -5,6 +5,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
 let birthdayMusicPlayer;
 let birthdayMusicReady = false;
+let musicStartRequested = false;
 
 window.onYouTubeIframeAPIReady = function () {
 
@@ -14,6 +15,10 @@ window.onYouTubeIframeAPIReady = function () {
             events: {
                 onReady: function (event) {
                     birthdayMusicReady = true;
+
+                    if (musicStartRequested) {
+                        event.target.playVideo();
+                    }
                 }
             }
         }
