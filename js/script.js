@@ -4,6 +4,7 @@ document.addEventListener("DOMContentLoaded", function () {
 // ==================================
 
 let birthdayMusicPlayer;
+let birthdayMusicReady = false;
 
 window.onYouTubeIframeAPIReady = function () {
 
@@ -12,8 +13,8 @@ window.onYouTubeIframeAPIReady = function () {
         {
             events: {
                 onReady: function (event) {
-    // Music will start when Next Page is clicked.
-}
+                    birthdayMusicReady = true;
+                }
             }
         }
     );
