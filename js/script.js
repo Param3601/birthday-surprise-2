@@ -12,8 +12,8 @@ window.onYouTubeIframeAPIReady = function () {
         {
             events: {
                 onReady: function (event) {
-                    event.target.playVideo();
-                }
+    // Music will start when Next Page is clicked.
+}
             }
         }
     );
